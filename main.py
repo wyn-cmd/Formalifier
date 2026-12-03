@@ -66,3 +66,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+def format_timestamp(ts: float) -> str:
+    """Formats epoch timestamp into ISO8601 string."""
+    raise NotImplementedError("format_timestamp not implemented")

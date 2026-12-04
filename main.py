@@ -66,3 +66,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+def format_timestamp(ts: float) -> str:
+    # format epoch ts as ISO8601
+    from datetime import datetime, timezone
+    # build a UTC time from the timestamp
+    dt = datetime.fromtimestamp(ts, tz=timezone.utc)
+    return dt.isoformat()
